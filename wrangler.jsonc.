@@ -1,9 +1,7 @@
-
 {
   "name": "hidden-hall-f238",
   "compatibility_date": "2026-12-16",
   "assets": {
-    "directory": ".",
-    "binding": "ASSETS"
+    "directory": "."
   }
 }
