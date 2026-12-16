@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07162f">
+<meta name="description" content="RSF Création — studio indépendant de jeux et applications. Découvrez et téléchargez Taxi-moto MLG.">
+<meta property="og:title" content="RSF CRÉATION — Jeux & applications">
+<meta property="og:description" content="Découvrez Taxi-moto MLG, le jeu signé RSF Création.">
+<meta property="og:image" content="assets/taxi-moto-mlg.webp">
+<title>RSF CRÉATION — Jeux & applications</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#06142c;--panel:#0d2344;--blue:#087be8;--cyan:#11d4d1;--orange:#ff8b22;--white:#f5f9ff;--muted:#a9bdd5;--line:#ffffff20}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 2%,#07578a66,transparent 34%),radial-gradient(ellipse at 88% 25%,#243a8566,transparent 38%),linear-gradient(145deg,#06142c,#081d3e 55%,#06142c);color:var(--white);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:3}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brand img{width:48px;height:48px}.brand b{font-size:17px;letter-spacing:.12em}.brand small{display:block;color:#50dce5;letter-spacing:.34em;font-size:10px;margin-top:2px}
+nav{display:flex;gap:27px;align-items:center}nav a{text-decoration:none;color:#c6d6e9;font-size:13px;font-weight:700}nav a:hover{color:#fff}
+select{background:#102b50;color:white;border:1px solid #426184;border-radius:13px;padding:10px;font-weight:700}
+.hero{padding:76px 0 62px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:54px;min-height:570px}
+.pill{display:inline-flex;border:1px solid #20c9e866;background:#0c9dc51c;color:#76eff2;border-radius:999px;padding:9px 14px;font-size:10px;letter-spacing:.16em;font-weight:900}
+h1{font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-.055em;margin:22px 0}.gradient{background:linear-gradient(95deg,#fff,#72eaff 52%,#ffb45b);background-clip:text;color:transparent}
+.lead{color:#b8c9df;line-height:1.8;font-size:16px;max-width:550px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:15px;text-decoration:none;font-weight:900;font-size:14px;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(100deg,#ffa52e,#ff701b);box-shadow:0 12px 30px #ff801e38}.secondary{border:1px solid #8bbce455;background:#ffffff0a}
+.visual{position:relative}.visual:before{content:"";position:absolute;inset:8% -5%;border-radius:38px;background:linear-gradient(135deg,#08c9d455,#0874f055);filter:blur(42px)}.visual img{position:relative;width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:30px;border:1px solid #a1edff66;box-shadow:0 26px 75px #0009}
+.section{padding:52px 0 76px}.section-head{margin-bottom:25px}.kicker{color:#54dce8;font-size:11px;font-weight:900;letter-spacing:.18em}.section h2{font-size:clamp(28px,4vw,40px);margin:8px 0}.sub{color:var(--muted);margin:0;line-height:1.7}
+.game{display:grid;grid-template-columns:142px 1fr auto;align-items:center;gap:22px;padding:22px;border:1px solid var(--line);background:linear-gradient(120deg,#ffffff13,#ffffff06);border-radius:25px;box-shadow:0 20px 55px #0004}.game img{width:142px;height:142px;object-fit:cover;border-radius:20px}.game h3{font-size:23px;margin:0 0 8px}.game p{color:#b8c9df;font-size:14px;line-height:1.6;margin:0}.tag{display:inline-block;margin-top:12px;padding:6px 10px;border-radius:99px;background:#0c9dc522;border:1px solid #20c9e844;color:#8cecf0;font-size:11px;font-weight:800}
+.download{background:linear-gradient(100deg,#ffa52e,#ff701b);box-shadow:0 10px 28px #ff801e38}.download.disabled{opacity:.55;cursor:not-allowed}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:22px}.feature{padding:20px;border:1px solid var(--line);background:#ffffff08;border-radius:19px}.feature strong{display:block;margin:8px 0}.feature p{color:var(--muted);font-size:13px;line-height:1.65;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-card{padding:26px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(140deg,#ffffff12,#ffffff05)}.about-card p{color:var(--muted);line-height:1.8}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#91a8c7;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:780px){nav{display:none}.hero{grid-template-columns:1fr;padding:52px 0 35px;gap:30px;min-height:0}.visual{max-width:480px;margin:auto}.game{grid-template-columns:84px 1fr;padding:15px;gap:14px}.game img{width:84px;height:84px}.game h3{font-size:18px}.download{grid-column:1/-1}.features{grid-template-columns:1fr}.about{grid-template-columns:1fr}.section{padding:38px 0 55px}}
+</style></head>
+<body><div class="wrap">
+<header>
+<a class="brand" href="#home"><img src="assets/rsf-mark.svg" alt="RSF"><span><b>RSF</b><small>CRÉATION</small></span></a>
+<nav><a href="#home" data-i="navHome">Accueil</a><a href="#games" data-i="navGames">Nos jeux</a><a href="#about" data-i="navAbout">À propos</a></nav>
+<select id="language" aria-label="Fiteny / Langue"><option value="mg">🇲🇬 Malagasy</option><option value="fr">🇫🇷 Français</option></select>
+</header>
+<main>
+<section class="hero" id="home"><div>
+<span class="pill" data-i="eyebrow">STUDIO GAMING INDÉPENDANT</span>
+<h1><span data-i="welcome">Tongasoa eto amin'ny</span><br><span class="gradient">RSF CRÉATION</span></h1>
+<p class="lead" data-i="intro">Mamorona traikefa gaming vaovao. Jereo ireo jeux noforoninay ary alao mivantana amin'ny findainao.</p>
+<div class="actions"><a class="btn primary" href="#games" data-i="discover">Hijery ny jeux ↓</a><a class="btn secondary" href="#about" data-i="aboutBtn">Fantaro izahay</a></div>
+</div><div class="visual"><img src="assets/taxi-moto-mlg.webp" alt="Sary ofisialin'ny Taxi-moto MLG"></div></section>
+
+<section class="section" id="games"><div class="section-head"><span class="kicker" data-i="ourUniverse">NY TONTOLONAY</span><h2 data-i="gamesTitle">Ny jeux-nay</h2><p class="sub" data-i="gamesSub">Jereo ireo jeux azo alaina.</p></div>
+<article class="game"><img src="assets/taxi-moto-mlg.webp" alt="Taxi-moto MLG"><div><h3>Taxi-moto MLG</h3><p data-i="gameDesc">Jeu Android noforonin'ny RSF CRÉATION.</p><span class="tag">ANDROID • APK</span></div>
+<a class="btn download disabled" id="download" href="#" aria-disabled="true"><span data-i="downloadText">Maka ny jeu</span> ↓</a></article>
+<div class="features">
+<div class="feature"><span>⚡</span><strong data-i="f1t">Misintona mivantana</strong><p data-i="f1p">Tsindrio ny bokotra rehefa vonona ny rohy fampidinana.</p></div>
+<div class="feature"><span>🎮</span><strong data-i="f2t">Lalao noforonina eto an-toerana</strong><p data-i="f2p">Tetikasa gaming avy amin'ny RSF CRÉATION.</p></div>
+<div class="feature"><span>📱</span><strong data-i="f3t">Natao ho an'ny finday</strong><p data-i="f3p">Pejy mifanaraka amin'ny finday sy solosaina.</p></div>
+</div></section>
+
+<section class="section about" id="about"><div><span class="kicker" data-i="aboutK">MOMBA ANAY</span><h2 data-i="aboutTitle">RSF CRÉATION</h2><p class="sub" data-i="aboutText">Studio mahaleo tena mamorona jeux sy traikefa nomerika. Ny tanjonay dia ny hizara tetikasa vita am-pitiavana sy mora raisina.</p></div><div class="about-card"><img src="assets/rsf-mark.svg" alt="RSF Création" style="width:62px;height:62px"><p data-i="aboutCard">Mamorona. Mampivoatra. Mizara.</p></div></section>
+</main>
+<footer><div class="foot"><span>© <span id="year"></span> RSF CRÉATION</span><span data-i="rights">Zo rehetra voatokana.</span></div></footer>
+</div>
+<script>
+/* Aorian'ny fampiakarana ny APK ao amin'ny Cloudflare R2, apetraho eto ny URL public HTTPS. */
+const GAME_DOWNLOAD_URL = "https://github.com/randrianarisoastephano05-prog/taxi-moto-mlg/releases/download/V1.0.0/Taxi-moto-MLG-com.example.taxi_moto_hd-20261215-111820-170-5035-1797322737200.apk";
+const T={
+mg:{navHome:"Fandraisana",navGames:"Ny jeux",navAbout:"Momba anay",eyebrow:"STUDIO GAMING MAHALEOTENA",welcome:"Tongasoa eto amin'ny",intro:"Mamorona traikefa gaming vaovao. Jereo ireo jeux noforoninay ary alao mivantana amin'ny findainao.",discover:"Hijery ny jeux ↓",aboutBtn:"Fantaro izahay",ourUniverse:"NY TONTOLONAY",gamesTitle:"Ny jeux-nay",gamesSub:"Jereo ireo jeux azo alaina.",gameDesc:"Jeu Android noforonin'ny RSF CRÉATION.",downloadText:"Maka ny jeu",f1t:"Misintona mivantana",f1p:"Tsindrio ny bokotra rehefa vonona ny rohy fampidinana.",f2t:"Jeu noforonina eto an-toerana",f2p:"Tetikasa gaming avy amin'ny RSF CRÉATION.",f3t:"Natao ho an'ny finday",f3p:"Pejy mifanaraka amin'ny finday sy solosaina.",aboutK:"MOMBA ANAY",aboutTitle:"RSF CRÉATION",aboutText:"Studio mahaleo tena mamorona jeux sy traikefa nomerika. Ny tanjonay dia ny hizara tetikasa vita am-pitiavana sy mora raisina.",aboutCard:"Mamorona. Mampivoatra. Mizara.",rights:"Zo rehetra voatokana."},
+fr:{navHome:"Accueil",navGames:"Nos jeux",navAbout:"À propos",eyebrow:"STUDIO DE JEUX INDÉPENDANT",welcome:"Bienvenue dans l'univers",intro:"Nous créons de nouvelles expériences gaming. Découvrez nos jeux et téléchargez-les directement sur votre téléphone.",discover:"Découvrir nos jeux ↓",aboutBtn:"Qui sommes-nous ?",ourUniverse:"NOTRE UNIVERS",gamesTitle:"Nos jeux",gamesSub:"Découvrez les jeux disponibles.",gameDesc:"Jeu Android créé par RSF CRÉATION.",downloadText:"Télécharger le jeu",f1t:"Téléchargement direct",f1p:"Le bouton lance le téléchargement dès que le lien est configuré.",f2t:"Jeu créé localement",f2p:"Un projet gaming signé RSF CRÉATION.",f3t:"Pensé pour mobile",f3p:"Un site adapté aux téléphones et aux ordinateurs.",aboutK:"À PROPOS",aboutTitle:"RSF CRÉATION",aboutText:"Studio indépendant qui crée des jeux et des expériences numériques. Notre objectif : partager des projets réalisés avec passion et accessibles à tous.",aboutCard:"Créer. Développer. Partager.",rights:"Tous droits réservés."}
+};
+function setLanguage(lang){const d=T[lang]||T.mg;document.documentElement.lang=lang;document.querySelectorAll("[data-i]").forEach(el=>{const k=el.dataset.i;if(d[k])el.textContent=d[k]});}
+document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
+document.getElementById("year").textContent=new Date().getFullYear();
+if(/^https:\/\/.+/i.test(GAME_DOWNLOAD_URL) && !GAME_DOWNLOAD_URL.includes("ADD_YOUR_")){
+ const a=document.getElementById("download");a.href=GAME_DOWNLOAD_URL;a.classList.remove("disabled");a.removeAttribute("aria-disabled");a.setAttribute("download","Taxi-moto-MLG.apk");
+}else{document.getElementById("download").addEventListener("click",e=>{e.preventDefault();alert("Ny rohy fampidinana dia mbola tsy napetraka. / Le lien de téléchargement n'est pas encore configuré.");});}
+setLanguage("mg");
+</script></body></html>
